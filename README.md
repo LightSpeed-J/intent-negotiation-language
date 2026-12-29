@@ -7,6 +7,8 @@ An intent negotiation language that makes intent, constraints, unresolved
 points, evidence, agreement state, verification, and authority delegation
 explicit in each utterance, for negotiations among humans and AI agents.
 
+提案: Keiji Kinoshita（LightSpeed-J）
+
 ## 現在の版
 
 - [仕様ドラフト v0.1](SPEC.md)（仮置き版。同意未確認の範囲を含む）
@@ -23,3 +25,7 @@ explicit in each utterance, for negotiations among humans and AI agents.
 
 反例・具体例の提案を歓迎します。Issueで、どの条項がどの具体例で
 崩れるかを示してください。
+
+## ライセンス
+
+[CC BY 4.0](LICENSE)（Creative Commons Attribution 4.0 International）
