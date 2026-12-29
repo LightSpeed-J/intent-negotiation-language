@@ -12,6 +12,7 @@ explicit in each utterance, for negotiations among humans and AI agents.
 ## 現在の版
 
 - [仕様ドラフト v0.1](SPEC.md)（仮置き版。同意未確認の範囲を含む）
+- [既存方式との対比表](COMPARISON.md)（v0.1の付帯資料）
 
 仮置きでも版として発行し、具体例で崩れたら更新します。
 参加者全員の明示的合意を発行の前提にはしません。
