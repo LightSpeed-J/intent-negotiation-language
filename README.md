@@ -1,11 +1,12 @@
 # 意図交渉言語 / Intent Negotiation Language
 
 意図・制約・未確定部分・根拠・合意状態・検証・権限委譲を発話に明示し、
-人間とエージェントの交渉を判定可能な形にするための言語の仕様です。
+人間とエージェント、およびエージェントとエージェントの交渉を
+判定可能な形にするための言語の仕様です。
 
 An intent negotiation language that makes intent, constraints, unresolved
 points, evidence, agreement state, verification, and authority delegation
-explicit in each utterance, for negotiations among humans and AI agents.
+explicit in each utterance, for negotiations between humans and AI agents, and among AI agents.
 
 提案: Keiji Kinoshita（LightSpeed-J）
 
