@@ -16,6 +16,7 @@ explicit in each utterance, for negotiations between humans and AI agents, and a
 - [既存方式との対比表](COMPARISON.md)（v0.1の付帯資料）
 - [最小実行可能モデル](MINIMAL-MODEL.md)（v0.1の付帯資料。提案・受領・同意・異議・拒否の状態遷移と反例テスト）
 - [符号化テスト](ENCODING-TEST.md)（v0.1の付帯資料。既出の具体例4件を最小モデルで書けるかの評価）
+- [v0.1に必要な改善のまとめ](IMPROVEMENTS.md)（v0.1の付帯資料。v0.2版以降で修正する予定の改善候補）
 
 仮置きでも版として発行し、具体例で崩れたら更新します。
 参加者全員の明示的合意を発行の前提にはしません。
