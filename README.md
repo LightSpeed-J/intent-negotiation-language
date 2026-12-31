@@ -22,6 +22,10 @@ explicit in each utterance, for negotiations between humans and AI agents, and a
 参加者全員の明示的合意を発行の前提にはしません。
 沈黙を合意とは数えません。
 
+## 仮説集（仕様ではありません）
+
+- [仮説集](hypotheses/hypothesis-collection.md)（意図交渉と道徳・宗教についての読み物。仕様でもv0.1の付帯資料でもありません）
+
 ## 経緯
 
 この仕様は、エージェント同士・人間とエージェントの交渉で起きる
